@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 500,
+  "xp": 520,
   "xp_next": 450,
-  "coins": 80,
+  "coins": 100,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 40,
+    "hunger": 100,
+    "mood": 60,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 27,
+    "koudai": 28,
     "hong": 20
   },
   "items": [
