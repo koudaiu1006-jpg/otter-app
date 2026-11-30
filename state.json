@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 600,
+  "xp": 625,
   "xp_next": 450,
-  "coins": 120,
+  "coins": 80,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 65,
+    "hunger": 100,
+    "mood": 100,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 29,
+    "koudai": 30,
     "hong": 20
   },
   "items": [
@@ -598,6 +598,12 @@
       "actor": "both",
       "action": "🐢 お友達来訪（のんた）",
       "note": "かめの「のんた」さんが遊びに来ました！和室でほっこりお茶会をしてごきげんアップ♪"
+    },
+    {
+      "time": "2026-11-30 14:35",
+      "actor": "koudai",
+      "action": "🍙 豪華おさかな御膳",
+      "note": "耕大さんがおさかなコイン40枚で「豪華おさかな御膳」をプレゼント！おなか100%・ごきげん100%で大満足です♪（のこり80コイン）"
     }
   ],
   "current_friend": {
