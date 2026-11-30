@@ -5,20 +5,20 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 625,
+  "xp": 640,
   "xp_next": 450,
-  "coins": 80,
+  "coins": 100,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
     "hunger": 88,
-    "mood": 90,
-    "clean": 44,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
     "koudai": 30,
-    "hong": 20
+    "hong": 21
   },
   "items": [
     {
@@ -604,6 +604,12 @@
       "actor": "koudai",
       "action": "🍙 豪華おさかな御膳",
       "note": "耕大さんがおさかなコイン40枚で「豪華おさかな御膳」をプレゼント！おなか100%・ごきげん100%で大満足です♪（のこり80コイン）"
+    },
+    {
+      "time": "2026-11-30 18:37",
+      "actor": "hong",
+      "action": "🫧 おふろ（むぎちゃんと一緒♪）",
+      "note": "虹さんがクルミちゃんとむぎちゃんをあわあわお風呂に入れてくれました！せいけつ100%・ごきげん100%・おさかなコイン+20枚（合計100枚）です♪"
     }
   ],
   "current_friend": {
