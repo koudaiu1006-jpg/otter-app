@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 695,
+  "xp": 715,
   "xp_next": 450,
-  "coins": 140,
+  "coins": 160,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
     "hunger": 100,
-    "mood": 80,
-    "clean": 52,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 31,
+    "koudai": 32,
     "hong": 22
   },
   "items": [
@@ -628,6 +628,12 @@
       "actor": "koudai",
       "action": "🐟 ごはん（くるんちゃんと一緒♪）",
       "note": "耕大さんがお魚ごはんをあげてくれました！お友達のくるんちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計140枚）です♪"
+    },
+    {
+      "time": "2026-12-01 20:16",
+      "actor": "koudai",
+      "action": "🫧 おふろ（くるんちゃんと一緒♪）",
+      "note": "耕大さんがクルミちゃんをきれいに洗ってくれました！おなか・ごきげん・せいけつ・なつき度すべて100%＆おさかなコイン+20枚（合計160枚）です♪"
     }
   ],
   "current_friend": {
