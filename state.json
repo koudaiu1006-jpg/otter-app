@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 675,
+  "xp": 695,
   "xp_next": 450,
-  "coins": 120,
+  "coins": 140,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 55,
+    "hunger": 100,
+    "mood": 80,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 30,
+    "koudai": 31,
     "hong": 22
   },
   "items": [
@@ -622,6 +622,12 @@
       "actor": "both",
       "action": "🦝 お友達来訪（くるん）",
       "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-01 20:15",
+      "actor": "koudai",
+      "action": "🐟 ごはん（くるんちゃんと一緒♪）",
+      "note": "耕大さんがお魚ごはんをあげてくれました！お友達のくるんちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計140枚）です♪"
     }
   ],
   "current_friend": {
