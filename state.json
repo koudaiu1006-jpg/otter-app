@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 815,
+  "xp": 835,
   "xp_next": 450,
-  "coins": 180,
+  "coins": 200,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 40,
-    "mood": 65,
+    "hunger": 100,
+    "mood": 80,
     "clean": 60,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 32,
+    "koudai": 33,
     "hong": 26
   },
   "items": [
@@ -670,6 +670,12 @@
       "actor": "both",
       "action": "🐦 お友達来訪（ゆきみ）",
       "note": "もふもふのシマエナガ「ゆきみ」ちゃんが遊びに来ました！クルミちゃんとおしゃべりしてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-04 08:07",
+      "actor": "koudai",
+      "action": "🐟 ごはん（鮭・ゆきみちゃんと一緒♪）",
+      "note": "耕大さんが朝のお仕事先からおいしい鮭のごはんをあげてくれました！遊びに来ているゆきみちゃんやむぎちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計200枚）です♪"
     }
   ],
   "current_friend": {
