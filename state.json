@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 835,
+  "xp": 855,
   "xp_next": 450,
   "coins": 200,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 100,
-    "mood": 80,
-    "clean": 60,
+    "hunger": 88,
+    "mood": 85,
+    "clean": 52,
     "bond": 100
   },
   "care_counts": {
@@ -195,7 +195,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-04T08:02:51+09:00",
+  "updated_at": "2026-12-04T11:02:29+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -676,6 +676,12 @@
       "actor": "koudai",
       "action": "🐟 ごはん（鮭・ゆきみちゃんと一緒♪）",
       "note": "耕大さんが朝のお仕事先からおいしい鮭のごはんをあげてくれました！遊びに来ているゆきみちゃんやむぎちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計200枚）です♪"
+    },
+    {
+      "time": "2026-12-04 11:02",
+      "actor": "both",
+      "action": "🐦 お友達来訪（ゆきみ）",
+      "note": "もふもふのシマエナガ「ゆきみ」ちゃんが遊びに来ました！クルミちゃんとおしゃべりしてごきげんアップ♪"
     }
   ],
   "current_friend": {
@@ -684,7 +690,7 @@
     "emoji": "🐦",
     "image_path": "otter-pet/friend-shimaenaga-transparent.png",
     "speech": "ちゅん♪ クルミちゃんのおへや あったかいね！",
-    "until": "2026-12-04 11:02"
+    "until": "2026-12-04 14:02"
   },
   "log": [
     {
