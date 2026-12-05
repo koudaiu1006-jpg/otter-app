@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 895,
+  "xp": 915,
   "xp_next": 450,
-  "coins": 220,
+  "coins": 240,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 15,
-    "mood": 45,
+    "hunger": 100,
+    "mood": 80,
     "clean": 44,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 34,
+    "koudai": 35,
     "hong": 26
   },
   "items": [
@@ -195,7 +195,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-05T17:02:34+09:00",
+  "updated_at": "2026-12-05 18:08",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -694,6 +694,12 @@
       "actor": "both",
       "action": "🐰 お友達来訪（もも）",
       "note": "うさぎの「もも」ちゃんが遊びに来ました！甘いおやつタイムでクルミちゃんもにっこり♪"
+    },
+    {
+      "time": "2026-12-05 18:08",
+      "actor": "koudai",
+      "action": "🐟 ごはん（むぎちゃんと一緒♪）",
+      "note": "耕大さんがお魚ごはんをあげてくれました！むぎちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計240枚）です♪"
     }
   ],
   "current_friend": {
