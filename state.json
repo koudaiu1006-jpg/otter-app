@@ -5,20 +5,20 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 915,
+  "xp": 955,
   "xp_next": 450,
-  "coins": 240,
+  "coins": 280,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 88,
-    "mood": 70,
-    "clean": 36,
+    "hunger": 100,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
     "koudai": 35,
-    "hong": 26
+    "hong": 28
   },
   "items": [
     {
@@ -195,7 +195,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-05T20:02:50+09:00",
+  "updated_at": "2026-12-05 20:18",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -700,6 +700,18 @@
       "actor": "koudai",
       "action": "🐟 ごはん（むぎちゃんと一緒♪）",
       "note": "耕大さんがお魚ごはんをあげてくれました！むぎちゃんとも仲良くもぐもぐして、おなか100%・ごきげん80%・おさかなコイン+20枚（合計240枚）です♪"
+    },
+    {
+      "time": "2026-12-05 20:18",
+      "actor": "hong",
+      "action": "🐟 ごはん（むぎちゃんと一緒♪）",
+      "note": "虹さんが夜のお魚ごはんをあげてくれました！むぎちゃんとも仲良くもぐもぐして、おなか100%・ごきげん85%・おさかなコイン+20枚（合計260枚）です♪"
+    },
+    {
+      "time": "2026-12-05 20:18",
+      "actor": "hong",
+      "action": "🫧 おふろ（むぎちゃんと一緒♪）",
+      "note": "虹さんがクルミちゃんとむぎちゃんをあわあわお風呂に入れてくれました！ぽかぽかぴかぴかで全ステータス100%＆おさかなコイン+20枚（合計280枚）です♪"
     }
   ],
   "current_friend": {
