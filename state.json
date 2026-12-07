@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 1055,
+  "xp": 1075,
   "xp_next": 450,
-  "coins": 320,
-  "scene": "washitsu",
-  "scene_until": null,
+  "coins": 220,
+  "scene": "onsen",
+  "scene_until": "2026-12-07 17:56",
   "stats": {
-    "hunger": 28,
-    "mood": 65,
-    "clean": 52,
+    "hunger": 100,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 35,
+    "koudai": 36,
     "hong": 30
   },
   "items": [
@@ -202,7 +202,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-07T14:09:39+09:00",
+  "updated_at": "2026-12-07T14:56:09+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -749,6 +749,12 @@
       "actor": "both",
       "action": "🐰 お友達来訪（もも）",
       "note": "うさぎの「もも」ちゃんが遊びに来ました！甘いおやつタイムでクルミちゃんもにっこり♪"
+    },
+    {
+      "time": "2026-12-07 14:56",
+      "actor": "koudai",
+      "action": "♨️ みんなで温泉旅行",
+      "note": "耕大さんがおさかなコイン100枚でクルミちゃんとむぎちゃんを紅葉の露天風呂へ連れて行ってくれました！（2026-12-07 17:56まで滞在予定・全ステータス100%に回復♪）"
     }
   ],
   "current_friend": {
