@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 1115,
+  "xp": 1135,
   "xp_next": 450,
-  "coins": 240,
+  "coins": 260,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
     "hunger": 100,
-    "mood": 65,
+    "mood": 85,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 37,
+    "koudai": 38,
     "hong": 30
   },
   "items": [
@@ -160,6 +160,13 @@
       "by": "both",
       "memory": "お友達のカピバラ「ゆず」が遊びに来たときのおみやげ♪",
       "at": "2026-12-06 11:05"
+    },
+    {
+      "name": "🧸 でかいカワウソのぬいぐるみ",
+      "emoji": "🦦",
+      "by": "koudai",
+      "memory": "耕大さんがプレゼントしてくれた、自分より大きいもちカワウソのぬいぐるみ！ぎゅーっと抱きついてお昼寝するのがお気に入り♪",
+      "at": "2026-12-08 17:11"
     }
   ],
   "avatars": {
@@ -202,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-08T17:06:00+09:00",
+  "updated_at": "2026-12-08T17:11:00+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -773,6 +780,12 @@
       "actor": "koudai",
       "action": "🐟 ごはん（むぎちゃんと一緒♪）",
       "note": "耕大さんが夕方のお魚ごはんをあげてくれました！むぎちゃんと仲良くもぐもぐして、おなか100%・ごきげん65%・おさかなコイン+20枚（合計240枚）です♪"
+    },
+    {
+      "time": "2026-12-08 17:11",
+      "actor": "koudai",
+      "action": "🦦 でかいカワウソのぬいぐるみ",
+      "note": "耕大さんがでかいカワウソのぬいぐるみをプレゼントしてくれました！むぎちゃんと一緒に乗っかったり抱きついたりして大はしゃぎ♪ごきげん85%・おさかなコイン+20枚（合計260枚）です！"
     }
   ],
   "current_friend": {
