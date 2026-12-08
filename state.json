@@ -11,9 +11,9 @@
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 64,
-    "mood": 80,
-    "clean": 76,
+    "hunger": 52,
+    "mood": 70,
+    "clean": 68,
     "bond": 100
   },
   "care_counts": {
@@ -202,7 +202,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-08T08:04:11+09:00",
+  "updated_at": "2026-12-08T11:02:08+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
