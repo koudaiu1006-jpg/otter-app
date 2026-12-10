@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 1275,
+  "xp": 1295,
   "xp_next": 450,
   "coins": 340,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 52,
-    "mood": 85,
-    "clean": 68,
+    "hunger": 40,
+    "mood": 90,
+    "clean": 60,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-10T17:06:41+09:00",
+  "updated_at": "2026-12-10T20:07:25+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -816,15 +816,21 @@
       "actor": "both",
       "action": "🦝 お友達来訪（くるん）",
       "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-10 20:07",
+      "actor": "both",
+      "action": "🐢 お友達来訪（のんた）",
+      "note": "かめの「のんた」さんが遊びに来ました！和室でほっこりお茶会をしてごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
+    "name": "のんた",
+    "species": "かめ",
+    "emoji": "🐢",
     "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "speech": "あそびにきたよ♪",
+    "until": "2026-12-10 23:07"
   },
   "log": [
     {
