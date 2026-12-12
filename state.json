@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "おとな期",
   "level": 7,
-  "xp": 1420,
+  "xp": 1440,
   "xp_next": 450,
   "coins": 380,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 88,
+    "hunger": 76,
     "mood": 100,
-    "clean": 92,
+    "clean": 84,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-12T08:06:35+09:00",
+  "updated_at": "2026-12-12T11:02:47+09:00",
   "logs": [
     {
       "time": "2026-11-14 12:28",
@@ -846,15 +846,21 @@
       "actor": "both",
       "action": "🐢 お友達来訪（のんた）",
       "note": "かめの「のんた」さんが遊びに来ました！和室でほっこりお茶会をしてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-12 11:02",
+      "actor": "both",
+      "action": "🐦 お友達来訪（ゆきみ）",
+      "note": "もふもふのシマエナガ「ゆきみ」ちゃんが遊びに来ました！クルミちゃんとおしゃべりしてごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "のんた",
-    "species": "かめ",
-    "emoji": "🐢",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "あそびにきたよ♪",
-    "until": "2026-12-12 11:06"
+    "name": "ゆきみ",
+    "species": "シマエナガ",
+    "emoji": "🐦",
+    "image_path": "otter-pet/friend-shimaenaga-transparent.png",
+    "speech": "ちゅん♪ クルミちゃんのおへや あったかいね！",
+    "until": "2026-12-12 14:02"
   },
   "log": [
     {
