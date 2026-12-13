@@ -4,20 +4,20 @@
   "name_confirmed": true,
   "stage": "adult",
   "stage_label": "だいおとな期",
-  "level": 11,
-  "xp": 1480,
-  "xp_next": 1500,
-  "coins": 400,
+  "level": 12,
+  "xp": 1500,
+  "xp_next": 1750,
+  "coins": 420,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
     "hunger": 88,
-    "mood": 85,
-    "clean": 44,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 42,
+    "koudai": 43,
     "hong": 36
   },
   "items": [
@@ -206,10 +206,10 @@
       "note": "虹さんの おふろで ついに Lv.5！にじいろの ネックレスを つけた おとな期に しんか🌟"
     }
   ],
-  "avatar_path": "otter-pet/avatar-adult-mochi-transparent.png",
+  "avatar_path": "otter-pet/avatar-adult-roomba.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-13T11:03:30+09:00",
+  "updated_at": "2026-12-13T11:06:00+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -396,6 +396,12 @@
       "actor": "both",
       "action": "🦝 お友達来訪（くるん）",
       "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
+    },
+    {
+      "at": "2026-12-13 11:06",
+      "by": "koudai",
+      "action": "🤖 ルンバ出動（お部屋ピカピカ♪）",
+      "note": "せいけつ 100% / ごきげん 100% / +20コイン（ルンバに乗ってスイスイおそうじ！Lv.12へレベルアップ🎉）"
     }
   ],
   "current_friend": {
@@ -462,6 +468,12 @@
       "actor": "koudai",
       "action": "🫧 おふろ（むぎちゃんと一緒♪）",
       "note": "続けて耕大さんがクルミちゃんとむぎちゃんをあわあわお風呂に入れてくれました！ぽかぽかぴかぴかで全ステータス100%＆おさかなコイン+20枚（合計380枚）です♪"
+    },
+    {
+      "at": "2026-12-13 11:06",
+      "by": "koudai",
+      "action": "🤖 ルンバ出動（お部屋ピカピカ♪）",
+      "note": "せいけつ 100% / ごきげん 100% / +20コイン（ルンバに乗ってスイスイおそうじ！Lv.12へレベルアップ🎉）"
     }
   ]
 }
