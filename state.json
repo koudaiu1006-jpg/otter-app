@@ -8,12 +8,12 @@
   "xp": 1550,
   "xp_next": 1750,
   "coins": 320,
-  "scene": "onsen",
-  "scene_until": "2026-12-14 02:47",
+  "scene": "washitsu",
+  "scene_until": null,
   "stats": {
-    "hunger": 100,
-    "mood": 100,
-    "clean": 100,
+    "hunger": 88,
+    "mood": 90,
+    "clean": 92,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-relax.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-13T23:47:19+09:00",
+  "updated_at": "2026-12-14T08:06:53+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -414,15 +414,21 @@
       "actor": "koudai",
       "action": "♨️ みんなで温泉旅行",
       "note": "耕大さんがおさかなコイン100枚で紅葉の露天風呂へ連れて行ってくれました！むぎちゃんたちとぽかぽか温まって、全ステータス100%になりました♪（2026-12-14 02:47ごろまで）"
+    },
+    {
+      "time": "2026-12-14 08:06",
+      "actor": "system",
+      "action": "♨️ 温泉旅行から おかえり",
+      "note": "みんなで温泉旅行から おうちの和室に かえってきました！ぽかぽか気分で ごきげんです♪"
     }
   ],
   "current_friend": {
-    "name": "こんた",
-    "species": "きつね",
-    "emoji": "🦊",
-    "image_path": "otter-pet/friend-fox-transparent.png",
-    "speech": "あそびにきたよ♪",
-    "until": "2026-12-13 23:04"
+    "name": "むぎ",
+    "species": "コーギー",
+    "emoji": "🐶",
+    "image_path": "otter-pet/friend-corgi-transparent.png",
+    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
+    "until": "ずっと一緒♪"
   },
   "log": [
     {
