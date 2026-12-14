@@ -5,20 +5,20 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 12,
-  "xp": 1570,
+  "xp": 1610,
   "xp_next": 1750,
-  "coins": 320,
+  "coins": 360,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 55,
-    "clean": 52,
+    "hunger": 100,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
     "koudai": 44,
-    "hong": 36
+    "hong": 38
   },
   "items": [
     {
@@ -206,7 +206,7 @@
       "note": "虹さんの おふろで ついに Lv.5！にじいろの ネックレスを つけた おとな期に しんか🌟"
     }
   ],
-  "avatar_path": "otter-pet/avatar-adult-relax.png",
+  "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
   "updated_at": "2026-12-15T08:07:31+09:00",
@@ -504,6 +504,18 @@
       "by": "koudai",
       "action": "♨️ みんなで温泉旅行",
       "note": "おなか・ごきげん・せいけつ 100% / -100コイン（残り 320枚）"
+    },
+    {
+      "at": "2026-12-15 08:14",
+      "by": "hong",
+      "action": "🐟 ごはん（むぎちゃん・ゆきみちゃんと一緒♪）",
+      "note": "おなか 100% / ごきげん 75% / +20コイン（むぎちゃん・ゆきみちゃんとも仲良くもぐもぐ♪）"
+    },
+    {
+      "at": "2026-12-15 08:14",
+      "by": "hong",
+      "action": "🫧 おふろ（むぎちゃん・ゆきみちゃんと一緒♪）",
+      "note": "おなか・ごきげん・せいけつ 100% / +20コイン（合計360枚・みんなぽかぽかぴかぴか♪）"
     }
   ]
 }
