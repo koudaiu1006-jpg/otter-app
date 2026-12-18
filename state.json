@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 13,
-  "xp": 1790,
+  "xp": 1810,
   "xp_next": 2000,
   "coins": 480,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 88,
-    "mood": 90,
-    "clean": 92,
+    "hunger": 76,
+    "mood": 95,
+    "clean": 84,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-eat.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-18T11:02:30+09:00",
+  "updated_at": "2026-12-18T14:03:16+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -462,15 +462,21 @@
       "actor": "both",
       "action": "🦊 お友達来訪（こんた）",
       "note": "きつねの「こんた」くんが遊びに来ました！秋の香りの焼き栗を分け合ってごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-18 14:03",
+      "actor": "both",
+      "action": "🦭 お友達来訪（しらたま）",
+      "note": "白もちカワウソの「しらたま」ちゃんが遊びに来ました！おそろいの丸いしっぽでごろごろしてごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "こんた",
-    "species": "きつね",
-    "emoji": "🦊",
-    "image_path": "otter-pet/friend-fox-transparent.png",
-    "speech": "あそびにきたよ♪",
-    "until": "2026-12-18 14:02"
+    "name": "しらたま",
+    "species": "白もちカワウソ",
+    "emoji": "🦭",
+    "image_path": "otter-pet/friend-whiteotter-transparent.png",
+    "speech": "おそろいの しっぽ♪",
+    "until": "2026-12-18 17:03"
   },
   "log": [
     {
