@@ -4,16 +4,16 @@
   "name_confirmed": true,
   "stage": "adult",
   "stage_label": "だいおとな期",
-  "level": 12,
-  "xp": 1770,
-  "xp_next": 1750,
+  "level": 13,
+  "xp": 1790,
+  "xp_next": 2000,
   "coins": 480,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 100,
-    "mood": 85,
-    "clean": 100,
+    "hunger": 88,
+    "mood": 90,
+    "clean": 92,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-eat.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-18T08:50:00+09:00",
+  "updated_at": "2026-12-18T11:02:30+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -456,15 +456,21 @@
       "actor": "both",
       "action": "🍊 お友達来訪（ゆず）",
       "note": "温泉好きのカピバラ「ゆず」くんが遊びに来ました！和室でのんびり日向ぼっこしてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-18 11:02",
+      "actor": "both",
+      "action": "🦊 お友達来訪（こんた）",
+      "note": "きつねの「こんた」くんが遊びに来ました！秋の香りの焼き栗を分け合ってごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "name": "こんた",
+    "species": "きつね",
+    "emoji": "🦊",
+    "image_path": "otter-pet/friend-fox-transparent.png",
+    "speech": "あそびにきたよ♪",
+    "until": "2026-12-18 14:02"
   },
   "log": [
     {
