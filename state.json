@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 13,
-  "xp": 1810,
+  "xp": 1830,
   "xp_next": 2000,
-  "coins": 480,
+  "coins": 500,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 76,
-    "mood": 95,
+    "hunger": 100,
+    "mood": 100,
     "clean": 84,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 47,
+    "koudai": 48,
     "hong": 41
   },
   "items": [
@@ -493,6 +493,12 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-18 14:31",
+      "by": "koudai",
+      "action": "🐟 ごはん",
+      "note": "耕大さんからお魚ごはん！おなか100%でもぐもぐ♪"
+    },
     {
       "at": "2026-12-13 08:23",
       "by": "koudai",
