@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 13,
-  "xp": 1830,
+  "xp": 1850,
   "xp_next": 2000,
   "coins": 500,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 52,
-    "mood": 60,
-    "clean": 52,
+    "hunger": 40,
+    "mood": 65,
+    "clean": 44,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-eat.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-19T11:02:25+09:00",
+  "updated_at": "2026-12-19T14:02:25+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -468,15 +468,21 @@
       "actor": "both",
       "action": "🦭 お友達来訪（しらたま）",
       "note": "白もちカワウソの「しらたま」ちゃんが遊びに来ました！おそろいの丸いしっぽでごろごろしてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-19 14:02",
+      "actor": "both",
+      "action": "🐦 お友達来訪（ゆきみ）",
+      "note": "もふもふのシマエナガ「ゆきみ」ちゃんが遊びに来ました！クルミちゃんとおしゃべりしてごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "name": "ゆきみ",
+    "species": "シマエナガ",
+    "emoji": "🐦",
+    "image_path": "otter-pet/friend-shimaenaga-transparent.png",
+    "speech": "ちゅん♪ クルミちゃんのおへや あったかいね！",
+    "until": "2026-12-19 17:02"
   },
   "log": [
     {
