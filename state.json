@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 13,
-  "xp": 1970,
+  "xp": 1990,
   "xp_next": 2000,
   "coins": 620,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 88,
-    "mood": 90,
-    "clean": 92,
+    "hunger": 76,
+    "mood": 95,
+    "clean": 84,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-21T08:03:52+09:00",
+  "updated_at": "2026-12-21T11:03:57+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -510,15 +510,21 @@
       "by": "hong",
       "action": "🎾 あそぶ（むぎちゃんと一緒♪）",
       "note": "ごきげん 100% / +20コイン（合計620枚・むぎちゃんと元気に追いかけっこ♪）"
+    },
+    {
+      "time": "2026-12-21 11:03",
+      "actor": "both",
+      "action": "🦊 お友達来訪（こんた）",
+      "note": "きつねの「こんた」くんが遊びに来ました！秋の香りの焼き栗を分け合ってごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "name": "こんた",
+    "species": "きつね",
+    "emoji": "🦊",
+    "image_path": "otter-pet/friend-fox-transparent.png",
+    "speech": "あそびにきたよ♪",
+    "until": "2026-12-21 14:03"
   },
   "log": [
     {
