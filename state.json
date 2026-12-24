@@ -3,17 +3,17 @@
   "name": "クルミ",
   "name_confirmed": true,
   "stage": "adult",
-  "stage_label": "だいおとな期",
-  "level": 14,
-  "xp": 2230,
-  "xp_next": 2250,
+  "stage_label": "でんせつ期",
+  "level": 15,
+  "xp": 2250,
+  "xp_next": 2550,
   "coins": 660,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 88,
-    "mood": 90,
-    "clean": 92,
+    "hunger": 76,
+    "mood": 95,
+    "clean": 84,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-24T17:07:35+09:00",
+  "updated_at": "2026-12-24T20:08:16+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -588,15 +588,21 @@
       "by": "hong",
       "action": "🎾 あそぶ（むぎちゃんと一緒♪）",
       "note": "ごきげん 90%→100% / +20コイン（合計660枚・XP 2,230/2,250）"
+    },
+    {
+      "time": "2026-12-24 20:08",
+      "actor": "both",
+      "action": "🦝 お友達来訪（くるん）",
+      "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "name": "くるん",
+    "species": "レッサーパンダ",
+    "emoji": "🦝",
+    "image_path": "otter-pet/friend-redpanda-transparent.png",
+    "speech": "りんご もってきたよ♪",
+    "until": "2026-12-24 23:08"
   },
   "log": [
     {
