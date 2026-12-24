@@ -5,20 +5,20 @@
   "stage": "adult",
   "stage_label": "でんせつ期",
   "level": 15,
-  "xp": 2250,
+  "xp": 2290,
   "xp_next": 2550,
-  "coins": 660,
+  "coins": 700,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 76,
-    "mood": 95,
-    "clean": 84,
+    "hunger": 100,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
     "koudai": 50,
-    "hong": 53
+    "hong": 55
   },
   "items": [
     {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-24T20:08:16+09:00",
+  "updated_at": "2026-12-24T20:11:13+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -628,6 +628,18 @@
       "actor": "koudai",
       "action": "🐟 ごはん",
       "note": "耕大さんがおいしいお魚ごはんをあげてくれました！おなか28%→100%・ごきげん75%→90%・おさかなコイン+20枚（合計600枚）♪ 耕大さんのお世話も記念すべき50回目になりました！"
+    },
+    {
+      "time": "2026-12-24 20:11",
+      "actor": "hong",
+      "action": "🐟 おやつ",
+      "note": "Lv.15「でんせつ期」のお祝いに、虹さんがクルミちゃん（とむぎちゃん）へおやつをあげてくれました！おなか76%→100%・ごきげん95%→100%・おさかなコイン+20枚♪"
+    },
+    {
+      "time": "2026-12-24 20:11",
+      "actor": "hong",
+      "action": "🫧 おふろ",
+      "note": "続けて虹さんがあわあわお風呂に入れてくれました！せいけつ84%→100%・全ステータス100%＆おさかなコイン+20枚（合計700枚）です♪"
     }
   ],
   "history": [
