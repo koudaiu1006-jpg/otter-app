@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "だいおとな期",
   "level": 14,
-  "xp": 2150,
+  "xp": 2170,
   "xp_next": 2250,
-  "coins": 580,
+  "coins": 600,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 75,
+    "hunger": 100,
+    "mood": 90,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 49,
+    "koudai": 50,
     "hong": 50
   },
   "items": [
@@ -206,10 +206,10 @@
       "note": "虹さんの おふろで ついに Lv.5！にじいろの ネックレスを つけた おとな期に しんか🌟"
     }
   ],
-  "avatar_path": "otter-pet/avatar-adult-happy.png",
+  "avatar_path": "otter-pet/avatar-adult-eat.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-24T14:10:02+09:00",
+  "updated_at": "2026-12-24 14:14",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -598,6 +598,12 @@
       "actor": "koudai",
       "action": "♨️ みんなで温泉旅行",
       "note": "耕大さんがおさかなコイン100枚で紅葉の露天風呂へ連れて行ってくれました！むぎちゃんたちとぽかぽか温まって、全ステータス100%になりました♪（2026-12-23 14:04ごろまで）"
+    },
+    {
+      "time": "2026-12-24 14:14",
+      "actor": "koudai",
+      "action": "🐟 ごはん",
+      "note": "耕大さんがおいしいお魚ごはんをあげてくれました！おなか28%→100%・ごきげん75%→90%・おさかなコイン+20枚（合計600枚）♪ 耕大さんのお世話も記念すべき50回目になりました！"
     }
   ],
   "history": [
