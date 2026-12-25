@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "でんせつ期",
   "level": 15,
-  "xp": 2290,
+  "xp": 2310,
   "xp_next": 2550,
   "coins": 700,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 52,
-    "mood": 60,
-    "clean": 68,
+    "hunger": 40,
+    "mood": 65,
+    "clean": 60,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-25T17:09:37+09:00",
+  "updated_at": "2026-12-25T20:09:25+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -594,15 +594,21 @@
       "actor": "both",
       "action": "🦝 お友達来訪（くるん）",
       "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
+    },
+    {
+      "time": "2026-12-25 20:09",
+      "actor": "both",
+      "action": "🐰 お友達来訪（もも）",
+      "note": "うさぎの「もも」ちゃんが遊びに来ました！甘いおやつタイムでクルミちゃんもにっこり♪"
     }
   ],
   "current_friend": {
-    "name": "むぎ",
-    "species": "コーギー",
-    "emoji": "🐶",
-    "image_path": "otter-pet/friend-corgi-transparent.png",
-    "speech": "わんっ♪ クルミちゃんと いっしょに おうちにいるよ！",
-    "until": "ずっと一緒♪"
+    "name": "もも",
+    "species": "うさぎ",
+    "emoji": "🐰",
+    "image_path": "otter-pet/friend-rabbit-eyebrows.png",
+    "speech": "あそびにきたよ♪",
+    "until": "2026-12-25 23:09"
   },
   "log": [
     {
