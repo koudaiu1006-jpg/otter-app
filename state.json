@@ -5,15 +5,15 @@
   "stage": "adult",
   "stage_label": "でんせつ期",
   "level": 15,
-  "xp": 2350,
+  "xp": 2370,
   "xp_next": 2550,
   "coins": 740,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 100,
-    "mood": 95,
-    "clean": 100,
+    "hunger": 88,
+    "mood": 100,
+    "clean": 92,
     "bond": 100
   },
   "care_counts": {
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-26T05:16:30+09:00",
+  "updated_at": "2026-12-26T08:03:53+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -612,9 +612,22 @@
       "by": "koudai",
       "action": "🧹 おそうじ",
       "note": "せいけつ 60%→100% / ごきげん 80%→95% / +20コイン（合計740枚・和室がぴかぴかに♪）"
+    },
+    {
+      "time": "2026-12-26 08:03",
+      "actor": "both",
+      "action": "🦝 お友達来訪（くるん）",
+      "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
     }
   ],
-  "current_friend": null,
+  "current_friend": {
+    "name": "くるん",
+    "species": "レッサーパンダ",
+    "emoji": "🦝",
+    "image_path": "otter-pet/friend-redpanda-transparent.png",
+    "speech": "りんご もってきたよ♪",
+    "until": "2026-12-26 11:03"
+  },
   "log": [
     {
       "time": "2026-11-28 08:29",
