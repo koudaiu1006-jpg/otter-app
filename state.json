@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "でんせつ期",
   "level": 15,
-  "xp": 2390,
+  "xp": 2410,
   "xp_next": 2550,
-  "coins": 740,
+  "coins": 760,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 28,
-    "mood": 65,
+    "hunger": 100,
+    "mood": 80,
     "clean": 52,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 52,
+    "koudai": 53,
     "hong": 55
   },
   "items": [
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-27T08:10:43+09:00",
+  "updated_at": "2026-12-27 08:11",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -822,6 +822,12 @@
       "by": "hong",
       "action": "🎾 あそぶ（むぎちゃんと一緒♪）",
       "note": "ごきげん 90%→100% / +20コイン（合計660枚・XP 2,230/2,250）"
+    },
+    {
+      "at": "2026-12-27 08:11",
+      "by": "koudai",
+      "action": "🐟 ごはん（のんたさん・むぎちゃんと一緒♪）",
+      "note": "おなか 28%→100% / ごきげん 65%→80% / +20コイン（合計760枚・XP 2410/2550）"
     }
   ]
 }
