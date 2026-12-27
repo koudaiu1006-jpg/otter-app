@@ -5,19 +5,19 @@
   "stage": "adult",
   "stage_label": "でんせつ期",
   "level": 15,
-  "xp": 2490,
+  "xp": 2510,
   "xp_next": 2550,
-  "coins": 820,
+  "coins": 780,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 52,
-    "mood": 70,
+    "hunger": 100,
+    "mood": 100,
     "clean": 68,
     "bond": 100
   },
   "care_counts": {
-    "koudai": 53,
+    "koudai": 54,
     "hong": 58
   },
   "items": [
@@ -209,7 +209,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-27T20:10:59+09:00",
+  "updated_at": "2026-12-28T05:06:06+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -630,6 +630,12 @@
       "actor": "both",
       "action": "🦝 お友達来訪（くるん）",
       "note": "レッサーパンダの「くるん」ちゃんが遊びに来ました！しゃきしゃきりんごを食べてごきげんアップ♪"
+    },
+    {
+      "at": "2026-12-28 05:06",
+      "by": "koudai",
+      "action": "🍙 豪華おさかな御膳",
+      "note": "おなか 52%→100% / ごきげん 70%→100% / -40コイン（残り 780枚・XP 2510/2550・むぎちゃんとも一緒にもぐもぐ♪）"
     }
   ],
   "current_friend": {
@@ -852,6 +858,12 @@
       "by": "hong",
       "action": "🎾 あそぶ（のんたさん・むぎちゃんと一緒♪）",
       "note": "ごきげん 80%→100% / +20コイン（合計820枚・XP 2470/2550）"
+    },
+    {
+      "at": "2026-12-28 05:06",
+      "by": "koudai",
+      "action": "🍙 豪華おさかな御膳",
+      "note": "おなか 52%→100% / ごきげん 70%→100% / -40コイン（残り 780枚・XP 2510/2550・むぎちゃんとも一緒にもぐもぐ♪）"
     }
   ]
 }
