@@ -8,12 +8,12 @@
   "xp": 2710,
   "xp_next": 2850,
   "coins": 620,
-  "scene": "onsen",
-  "scene_until": "2026-12-30 23:59",
+  "scene": "washitsu",
+  "scene_until": null,
   "stats": {
-    "hunger": 100,
-    "mood": 100,
-    "clean": 100,
+    "hunger": 88,
+    "mood": 90,
+    "clean": 92,
     "bond": 100
   },
   "care_counts": {
@@ -216,7 +216,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2026-12-30T20:18:07+09:00",
+  "updated_at": "2026-12-31T08:06:41+09:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -673,6 +673,12 @@
       "by": "hong",
       "action": "🎾 あそぶ（むぎちゃんと一緒♪）",
       "note": "ごきげん 70%→100% / 全ステータス100% / +20コイン（合計620枚・XP 2710/2850・温泉旅行を満喫中♪）"
+    },
+    {
+      "time": "2026-12-31 08:06",
+      "actor": "system",
+      "action": "♨️ 温泉旅行から おかえり",
+      "note": "みんなで温泉旅行から おうちの和室に かえってきました！ぽかぽか気分で ごきげんです♪"
     }
   ],
   "current_friend": {
