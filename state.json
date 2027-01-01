@@ -4,21 +4,21 @@
   "name_confirmed": true,
   "stage": "adult",
   "stage_label": "でんせつ期",
-  "level": 16,
-  "xp": 2780,
-  "xp_next": 2850,
-  "coins": 660,
+  "level": 17,
+  "xp": 2855,
+  "xp_next": 3150,
+  "coins": 720,
   "scene": "washitsu",
   "scene_until": null,
   "stats": {
-    "hunger": 52,
-    "mood": 35,
-    "clean": 68,
+    "hunger": 92,
+    "mood": 100,
+    "clean": 100,
     "bond": 100
   },
   "care_counts": {
     "koudai": 58,
-    "hong": 64
+    "hong": 67
   },
   "items": [
     {
@@ -216,7 +216,7 @@
   "avatar_path": "otter-pet/avatar-adult-happy.png",
   "background_path": "otter-pet/bg-washitsu.png",
   "created_at": "2026-11-14T12:28:00+09:00",
-  "updated_at": "2027-01-01T20:11:20+09:00",
+  "updated_at": "2027-01-01 20:13:00",
   "logs": [
     {
       "at": "2026-12-13 08:23",
@@ -697,6 +697,30 @@
       "actor": "both",
       "action": "🐰 お友達来訪（もも）",
       "note": "うさぎの「もも」ちゃんが遊びに来ました！甘いおやつタイムでクルミちゃんもにっこり♪"
+    },
+    {
+      "at": "2027-01-01 20:13",
+      "by": "hong",
+      "action": "🐟 ごはん",
+      "note": "にじさんがごはん！おなか 52%→100% / ごきげん 35%→45% / +20コイン（合計680枚・XP 2810/2850）"
+    },
+    {
+      "at": "2027-01-01 20:13",
+      "by": "hong",
+      "action": "🎾 あそぶ",
+      "note": "にじさんとたくさんあそんだよ！ごきげん 45%→100% / おなか 100%→92% / せいけつ 68%→62% / +20コイン（合計700枚・XP 2835/2850）"
+    },
+    {
+      "at": "2027-01-01 20:13",
+      "by": "hong",
+      "action": "🫧 おふろ",
+      "note": "にじさんとおふろでぴかぴか！せいけつ 62%→100% / +20コイン（合計720枚・XP 2855/3150）"
+    },
+    {
+      "time": "2027-01-01 20:13",
+      "actor": "system",
+      "action": "🎉 Lv.17 レベルアップ！",
+      "note": "にじさんのお世話で Lv.16→Lv.17（でんせつ期）にレベルアップしました！"
     }
   ],
   "current_friend": {
